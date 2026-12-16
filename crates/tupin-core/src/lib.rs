@@ -1,5 +1,6 @@
 //! Lógica da TupinIDE sem dependência de interface.
 
+pub mod agent;
 pub mod completion;
 pub mod config;
 pub mod diff;
