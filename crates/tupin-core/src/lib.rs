@@ -7,6 +7,7 @@ pub mod diff;
 pub mod git;
 pub mod lang;
 pub mod lsp;
+pub mod music;
 pub mod process;
 pub mod project;
 pub mod theme;
