@@ -206,4 +206,6 @@ tree-sitter. A fonte JetBrainsMono Nerd Font segue a
 [SIL Open Font License](crates/tupin-app/assets/fonts/OFL.txt). Projeto independente, sem vínculo
 com Anthropic, OpenAI ou Spotify.
 
-Ainda não há licença definida para o código.
+## Licença
+
+[MIT](LICENSE). A fonte embutida mantém a licença própria, citada acima.
