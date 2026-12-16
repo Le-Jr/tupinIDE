@@ -1,0 +1,30 @@
+[package]
+name = "tupin-app"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "tupin"
+path = "src/main.rs"
+
+[dependencies]
+tupin-core = { path = "../tupin-core" }
+gpui = "0.3"
+gpui_platform = { version = "0.3", features = ["wayland", "x11", "font-kit"] }
+gpui-base = "1"
+gpui-component-assets = { package = "gpui-kit-assets", version = "1" }
+gpui-component = { version = "1", features = ["tree-sitter-languages"] }
+alacritty_terminal = "0.26"
+anyhow = "1"
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+dirs = "6"
+futures = "0.3"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp"] }
+lsp-types = { version = "0.97", features = ["proposed"] }
+serde_json = "1"
+
+[dev-dependencies]
+gpui = { version = "0.3", features = ["test-support"] }
+gpui_platform = { version = "0.3", features = ["test-support"] }
+gpui_renderer_wgpu = { version = "0.3", features = ["test-support"] }
