@@ -1,0 +1,27 @@
+[package]
+name = "tupin-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+anyhow = "1"
+futures-channel = "0.3"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.9"
+regex = "1"
+similar = { version = "2.7", features = ["unicode"] }
+ignore = "0.4"
+dirs = "6"
+ureq = { version = "3", features = ["json"] }
+lsp-types = { version = "0.97", features = ["proposed"] }
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+[target.'cfg(target_os = "linux")'.dependencies]
+zbus = "5"
+
+[dev-dependencies]
+tempfile = "3"
